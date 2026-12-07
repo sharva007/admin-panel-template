@@ -1,0 +1,464 @@
+@import './index.css';
+
+html {
+  font-size: 19.4px;
+}
+@media (max-width: 1360px) {
+  html {
+    font-size: 18.2px;
+  }
+}
+@media (max-width: 640px) {
+  html {
+    font-size: 17px;
+  }
+}
+
+body {
+  font-family: var(--font-sans) !important;
+}
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display) !important;
+}
+
+html,
+body,
+.glass,
+.glass-subtle,
+.glass-strong,
+.floating-pill-capsule,
+.navy-glass-panel {
+  transition:
+    background-color 360ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 320ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 280ms cubic-bezier(0.22, 1, 0.36, 1),
+    box-shadow 360ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html.lenis,
+html.lenis body {
+  height: auto;
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.modal-scrim {
+  background: rgba(11, 16, 26, 0.42);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+[data-theme='dark'] .modal-scrim {
+  background: rgba(0, 0, 0, 0.68);
+}
+
+.glass-dropdown-menu {
+  background: linear-gradient(155deg, rgba(255, 255, 255, 0.96), rgba(246, 248, 252, 0.94));
+  border: 1px solid rgba(196, 206, 218, 0.95);
+  -webkit-backdrop-filter: blur(4px) saturate(150%);
+  backdrop-filter: blur(4px) saturate(150%);
+  box-shadow: 0 14px 34px -12px rgba(15, 23, 42, 0.18);
+}
+[data-theme='dark'] .glass-dropdown-menu {
+  background: linear-gradient(155deg, rgba(28, 31, 38, 0.96), rgba(20, 22, 27, 0.98));
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 16px 38px -12px rgba(0, 0, 0, 0.65);
+}
+
+/* Exact Identical Deep Obsidian Sidebar in BOTH Light & Dark Modes */
+.dark-chrome-surface {
+  position: relative;
+  isolation: isolate;
+  background: #14171f !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 14px 32px -14px rgba(0, 0, 0, 0.42);
+  color: #f4f6f9 !important;
+}
+
+.navy-glass-panel {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: linear-gradient(155deg, rgba(24, 28, 38, 0.94) 0%, rgba(16, 19, 26, 0.97) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.1),
+    0 12px 28px -14px rgba(0, 0, 0, 0.38);
+  color: #f4f6f9;
+}
+
+.cyan-pill-tag {
+  background: rgb(var(--brand));
+  color: #ffffff;
+}
+
+.floating-pill-capsule {
+  border-radius: 9999px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.86), rgba(246, 248, 252, 0.72));
+  border: 1px solid rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: blur(3px) saturate(145%);
+  backdrop-filter: blur(3px) saturate(145%);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.95),
+    0 6px 20px -10px rgba(15, 23, 42, 0.1),
+    0 1px 3px rgba(15, 23, 42, 0.04);
+}
+[data-theme='dark'] .floating-pill-capsule {
+  background: linear-gradient(135deg, rgba(30, 33, 40, 0.86), rgba(22, 24, 30, 0.78));
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 8px 24px -12px rgba(0, 0, 0, 0.5);
+}
+[data-backdrop='silk'][data-theme='light'] .floating-pill-capsule {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.66), rgba(248, 250, 254, 0.5));
+}
+[data-backdrop='silk'][data-theme='dark'] .floating-pill-capsule {
+  background: linear-gradient(135deg, rgba(24, 27, 34, 0.6), rgba(18, 20, 26, 0.46));
+}
+
+.active-navy-pill {
+  background: #1a202c;
+  color: #ffffff;
+  box-shadow: 0 3px 10px -3px rgba(15, 23, 42, 0.28);
+}
+[data-theme='dark'] .active-navy-pill {
+  background: rgb(var(--brand));
+  color: #ffffff;
+}
+
+/* Sidebar active navigation pill: crisp white in Light Mode ONLY; Dark Mode stays brand blue */
+.sidebar-active-pill {
+  background: #f8fafc;
+  box-shadow: 0 4px 14px -3px rgba(0, 0, 0, 0.35);
+}
+.sidebar-nav-active,
+.sidebar-nav-active .sidebar-nav-active-icon {
+  color: #0f172a !important;
+}
+.sidebar-nav-active .sidebar-nav-active-badge {
+  background: rgba(15, 23, 42, 0.1) !important;
+  color: #0f172a !important;
+}
+
+[data-theme='dark'] .sidebar-active-pill {
+  background: rgb(var(--brand));
+  box-shadow: 0 3px 10px -3px rgba(15, 23, 42, 0.28);
+}
+[data-theme='dark'] .sidebar-nav-active,
+[data-theme='dark'] .sidebar-nav-active .sidebar-nav-active-icon {
+  color: #ffffff !important;
+}
+[data-theme='dark'] .sidebar-nav-active .sidebar-nav-active-badge {
+  background: rgba(255, 255, 255, 0.18) !important;
+  color: #ffffff !important;
+}
+
+.liquid-orb-badge {
+  background: linear-gradient(145deg, #272d3a 0%, #151820 100%);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* ---- Background-Only Silk Editorial Wallpaper (Tasteful Architectural Waves — Shows Glassmorphism Clearly!) ---- */
+.silk-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  transition: opacity 1400ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.silk-backdrop-light {
+  background-color: #d6e0ec;
+  background-image:
+    radial-gradient(58% 52% at 14% 14%, rgba(92, 148, 212, 0.72) 0%, transparent 62%),
+    radial-gradient(54% 48% at 86% 16%, rgba(226, 178, 128, 0.74) 0%, transparent 58%),
+    radial-gradient(56% 58% at 78% 88%, rgba(96, 178, 172, 0.66) 0%, transparent 62%),
+    radial-gradient(48% 46% at 24% 86%, rgba(146, 162, 208, 0.6) 0%, transparent 60%),
+    linear-gradient(135deg, #c7d5e6 0%, #e0e7f0 48%, #cedbe8 100%);
+}
+
+.silk-backdrop-dark {
+  background-color: #101218;
+  background-image:
+    radial-gradient(56% 48% at 14% 16%, rgba(54, 92, 142, 0.52) 0%, transparent 62%),
+    radial-gradient(52% 46% at 86% 14%, rgba(142, 108, 78, 0.42) 0%, transparent 58%),
+    radial-gradient(54% 52% at 78% 86%, rgba(42, 104, 108, 0.44) 0%, transparent 60%),
+    radial-gradient(48% 44% at 22% 86%, rgba(66, 74, 104, 0.36) 0%, transparent 58%),
+    linear-gradient(145deg, #0c0e13 0%, #14171f 50%, #0e1218 100%);
+}
+
+/* ---- High-Frame-Rate GPU-Composited Theme Transition (WAAPI driven) ---- */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+::view-transition-old(root) {
+  z-index: 1;
+}
+::view-transition-new(root) {
+  z-index: 9999;
+  will-change: clip-path;
+}
+
+html.theme-transitioning,
+html.theme-transitioning * {
+  transition:
+    background-color 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 500ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 450ms cubic-bezier(0.22, 1, 0.36, 1) !important;
+}
+
+@keyframes bell-wiggle {
+  0%,
+  88%,
+  100% {
+    transform: rotate(0deg);
+  }
+  90% {
+    transform: rotate(10deg);
+  }
+  93% {
+    transform: rotate(-8deg);
+  }
+  96% {
+    transform: rotate(5deg);
+  }
+  98% {
+    transform: rotate(-3deg);
+  }
+}
+.bell-wiggle {
+  animation: bell-wiggle 5.2s ease-in-out infinite;
+}
+
+.admin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.admin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.admin-scroll::-webkit-scrollbar-thumb {
+  background: rgb(var(--line-strong) / 0.55);
+  border-radius: 999px;
+}
+.admin-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--brand) / 0.65);
+}
+
+.sidebar-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: transparent transparent;
+}
+.sidebar-scroll:hover {
+  scrollbar-color: rgba(148, 163, 184, 0.24) transparent;
+}
+.sidebar-scroll::-webkit-scrollbar {
+  width: 3px;
+  height: 3px;
+}
+.sidebar-scroll::-webkit-scrollbar-track {
+  background: transparent;
+  margin: 6px 0;
+}
+.sidebar-scroll::-webkit-scrollbar-thumb {
+  background: transparent;
+  border-radius: 999px;
+}
+.sidebar-scroll:hover::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.26);
+}
+.sidebar-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--brand) / 0.7);
+}
+
+/* ---- Third Theme: Cirrel Glass (Softly Blurred Sculpted Orbs for True Glassmorphism) ---- */
+.cirrel-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+  background: linear-gradient(140deg, #dce8f8 0%, #edf2f9 45%, #e2f1ee 100%);
+}
+
+.cirrel-backdrop-blur {
+  position: absolute;
+  inset: -28px;
+  filter: blur(14px);
+  transform: translateZ(0);
+}
+
+.cirrel-orb {
+  position: absolute;
+  display: block;
+  border-radius: 50%;
+  box-shadow: 0 40px 80px -30px rgba(10, 40, 90, 0.35);
+}
+
+.cirrel-orb-1 {
+  width: 560px;
+  height: 560px;
+  top: 34%;
+  left: -130px;
+  background: radial-gradient(
+    circle at 32% 28%,
+    #b9dcff 0%,
+    #3b93ff 34%,
+    #0a5ad6 68%,
+    #06378f 100%
+  );
+}
+
+.cirrel-orb-2 {
+  width: 320px;
+  height: 320px;
+  top: -60px;
+  right: 7%;
+  background: radial-gradient(
+    circle at 30% 28%,
+    #dbeafe 0%,
+    #60a5fa 38%,
+    #2563eb 76%,
+    #1d4ed8 100%
+  );
+}
+
+.cirrel-orb-3 {
+  width: 480px;
+  height: 480px;
+  right: -110px;
+  bottom: -130px;
+  background: radial-gradient(
+    circle at 34% 30%,
+    #dcfbff 0%,
+    #5fd6ec 38%,
+    #129cb6 76%,
+    #0a6b86 100%
+  );
+}
+
+.cirrel-orb-4 {
+  width: 220px;
+  height: 220px;
+  bottom: 7%;
+  left: 46%;
+  background: radial-gradient(
+    circle at 34% 30%,
+    #e1fff0 0%,
+    #6fe3ae 42%,
+    #1fae79 80%,
+    #127a55 100%
+  );
+}
+
+.cirrel-orb-5 {
+  width: 170px;
+  height: 170px;
+  top: 10%;
+  left: 31%;
+  background: radial-gradient(
+    circle at 30% 26%,
+    #ffffff 0%,
+    #eef4fb 30%,
+    #c9d6e6 70%,
+    #9fb2c9 100%
+  );
+}
+
+[data-theme='cirrel'] .bg-canvas {
+  background-color: transparent !important;
+}
+
+[data-theme='cirrel'] .glass,
+[data-theme='cirrel'] .glass-strong,
+[data-theme='cirrel'] .glass-subtle {
+  background: rgba(255, 255, 255, 0.52) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(190%) !important;
+  backdrop-filter: blur(22px) saturate(190%) !important;
+  border-color: rgba(255, 255, 255, 0.72) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    0 18px 40px -22px rgba(15, 30, 60, 0.28) !important;
+}
+
+[data-theme='cirrel'] .floating-pill-capsule {
+  background: rgba(255, 255, 255, 0.56) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(190%) !important;
+  backdrop-filter: blur(22px) saturate(190%) !important;
+  border-color: rgba(255, 255, 255, 0.78) !important;
+}
+
+[data-theme='cirrel'] .dark-chrome-surface {
+  background: rgba(255, 255, 255, 0.52) !important;
+  -webkit-backdrop-filter: blur(22px) saturate(190%) !important;
+  backdrop-filter: blur(22px) saturate(190%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.88),
+    0 18px 40px -22px rgba(15, 30, 60, 0.28) !important;
+  color: #0f172a !important;
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .text-white {
+  color: #0f172a;
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .liquid-orb-badge,
+[data-theme='cirrel'] .dark-chrome-surface .liquid-orb-badge.text-white {
+  color: #ffffff;
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .text-slate-300 {
+  color: #1e293b;
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .text-slate-400 {
+  color: #475569;
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .border-white\/10,
+[data-theme='cirrel'] .dark-chrome-surface .border-white\/15 {
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .bg-white\/\[0\.06\],
+[data-theme='cirrel'] .dark-chrome-surface .bg-white\/\[0\.05\] {
+  background-color: rgba(255, 255, 255, 0.45);
+}
+
+[data-theme='cirrel'] .dark-chrome-surface .bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.08);
+}
+
+[data-theme='cirrel'] .dark-chrome-surface button:hover.hover\:bg-white\/10 {
+  background-color: rgba(15, 23, 42, 0.07);
+}
+
+[data-theme='cirrel'] .sidebar-active-pill {
+  background: rgb(var(--brand));
+  box-shadow: 0 6px 16px -6px rgb(var(--brand) / 0.55);
+}
+
+[data-theme='cirrel'] .sidebar-nav-active,
+[data-theme='cirrel'] .sidebar-nav-active .sidebar-nav-active-icon {
+  color: #ffffff !important;
+}
+
+[data-theme='cirrel'] .sidebar-nav-active .sidebar-nav-active-badge {
+  background: rgba(255, 255, 255, 0.22) !important;
+  color: #ffffff !important;
+}

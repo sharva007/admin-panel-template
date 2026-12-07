@@ -1,0 +1,234 @@
+/* ==========================================================================
+   DESIGN TOKENS — v3.6 (DM Sans + Sora · High Readability · Calm Graphite Dark)
+   ========================================================================== */
+:root,
+[data-theme='light'] {
+  color-scheme: light;
+
+  --ink: 11 16 26;
+  --ink-soft: 28 36 52;
+  --brand: 30 100 176;
+  --brand-strong: 20 78 144;
+  --brand-bright: 52 132 208;
+  --brand-soft: 230 240 251;
+
+  --canvas: 237 240 245;
+  --surface: 255 255 255;
+  --surface-raised: 245 247 250;
+  --surface-dark: 17 20 27;
+  --line: 196 206 218;
+  --line-strong: 148 162 180;
+
+  /* Ultra-crisp Light Mode text contrast */
+  --content: 24 33 48;
+  --content-muted: 56 68 86;
+  --content-subtle: 86 98 116;
+  --content-inverse: 255 255 255;
+
+  --success: 15 134 86;
+  --warning: 184 108 12;
+  --danger: 196 42 54;
+
+  --gradient-brand: linear-gradient(95deg, rgb(20 78 144), rgb(30 100 176));
+  --gradient-canvas:
+    radial-gradient(920px 540px at 88% 2%, rgb(196 214 234 / 0.36), transparent 62%),
+    radial-gradient(840px 520px at 8% 92%, rgb(212 220 232 / 0.34), transparent 60%);
+  --gradient-panel: linear-gradient(155deg, rgb(24 28 38), rgb(16 19 26));
+
+  /* Crisp Low-Blur Liquid Glass */
+  --glass-blur: 2.5px;
+  --glass-blur-subtle: 2px;
+  --glass-blur-strong: 4px;
+  --glass-saturate: 1.45;
+  --glass-contrast: 1.02;
+  --glass-brightness: 1.01;
+
+  --glass-fill-from: 255 255 255 / 0.8;
+  --glass-fill-to: 255 255 255 / 0.64;
+  --glass-subtle-fill-from: 255 255 255 / 0.68;
+  --glass-subtle-fill-to: 255 255 255 / 0.52;
+  --glass-strong-fill-from: 255 255 255 / 0.86;
+  --glass-strong-fill-to: 250 252 255 / 0.74;
+  --glass-fallback-fill: 252 253 255 / 0.98;
+
+  --glass-border: 255 255 255 / 0.9;
+  --glass-rim-top: 255 255 255 / 1;
+  --glass-rim-mid: 255 255 255 / 0.68;
+  --glass-rim-accent: 162 176 194 / 0.34;
+  --glass-rim-bottom: 148 164 184 / 0.44;
+  --glass-rim-hover-top: 255 255 255 / 1;
+  --glass-rim-hover-bottom: 30 100 176 / 0.4;
+
+  --glass-inner-top: 255 255 255 / 0.94;
+  --glass-inner-left: 255 255 255 / 0.56;
+  --glass-inner-bottom: 15 23 42 / 0.04;
+  --glass-sheen: 255 255 255 / 0.22;
+  --glass-caustic: 52 132 208 / 0.03;
+  --glass-grain-opacity: 0.012;
+  --glass-grain-svg: none;
+
+  --glass-shadow: 0 2px 6px rgb(15 23 42 / 0.05), 0 12px 26px -12px rgb(15 23 42 / 0.1);
+  --glass-shadow-subtle: 0 1px 3px rgb(15 23 42 / 0.04), 0 8px 18px -10px rgb(15 23 42 / 0.07);
+  --glass-shadow-hover: 0 6px 14px rgb(15 23 42 / 0.08), 0 18px 34px -12px rgb(15 23 42 / 0.14);
+
+  --input-bg: 255 255 255 / 0.88;
+  --input-bg-hover: 255 255 255 / 0.96;
+  --input-bg-focus: 255 255 255 / 1;
+  --input-border: 182 194 210 / 0.95;
+
+  --orb-1: 156 184 216 / 0.2;
+  --orb-2: 188 204 224 / 0.18;
+  --orb-3: 170 192 216 / 0.16;
+  --orb-4: 184 200 220 / 0.14;
+  --orb-blur: 96px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.22, 1.22, 0.36, 1);
+  --dur-fast: 185ms;
+  --dur-copy: 205ms;
+  --dur-base: 320ms;
+  --dur-route-in: 345ms;
+  --dur-slow: 480ms;
+  --dur-theme: 960ms;
+  --dur-enter: 600ms;
+
+  --font-sans: 'Urbanist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Bricolage Grotesque', 'Urbanist', ui-sans-serif, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --text-eyebrow: 0.75rem;
+  --text-xs: 0.78rem;
+  --text-sm: 0.89rem;
+  --text-base: 1rem;
+  --text-lg: 1.15rem;
+  --text-xl: 1.4rem;
+  --text-2xl: 1.65rem;
+  --text-3xl: 2.15rem;
+  --text-hero: clamp(1.9rem, 3vw, 2.6rem);
+  --text-4xl: clamp(1.9rem, 3vw, 2.6rem);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 2px 6px rgb(15 23 42 / 0.05), 0 10px 24px -10px rgb(15 23 42 / 0.09);
+  --shadow-float: 0 6px 16px rgb(15 23 42 / 0.09), 0 22px 44px -16px rgb(15 23 42 / 0.16);
+  --shadow-focus: 0 0 0 3px rgb(30 100 176 / 0.22);
+  --shadow-glow: 0 4px 12px -6px rgb(30 100 176 / 0.2);
+
+  --space-section: 4rem;
+  --space-gutter: 1.75rem;
+  --space-card: 1.35rem;
+  --layout-max: 1560px;
+  --layout-sidebar: 292px;
+  --layout-header: 72px;
+
+  --scrim: 11 16 26 / 0.4;
+  --pill-indicator: 30 100 176 / 0.12;
+  --code-bar-bg: 17 20 27 / 0.96;
+}
+
+/* ---- Dark Theme: Ultra-Calm Neutral Graphite (-10% futuristic, zero electric glow) ---- */
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --canvas: 17 18 21; /* #111215  calm matte graphite */
+  --surface: 24 26 31; /* #181a1f */
+  --surface-raised: 32 35 42;
+  --line: 48 52 62;
+  --line-strong: 70 76 90;
+  --ink: 244 246 249;
+  --ink-soft: 214 218 226;
+  --content: 204 209 218;
+  --content-muted: 152 158 170;
+  --content-subtle: 116 122 134;
+  --content-inverse: 17 18 21;
+
+  --brand: 91 155 213; /* #5b9bd5  restrained editorial steel-blue */
+  --brand-strong: 136 186 232;
+  --brand-bright: 91 155 213;
+  --brand-soft: 34 44 58;
+
+  --success: 58 196 144;
+  --warning: 232 174 58;
+  --danger: 232 108 112;
+
+  --glass-blur: 2.5px;
+  --glass-blur-subtle: 2px;
+  --glass-blur-strong: 4px;
+  --glass-saturate: 1.22;
+  --glass-contrast: 1.01;
+  --glass-brightness: 1;
+
+  --glass-fill-from: 28 30 36 / 0.82;
+  --glass-fill-to: 22 24 29 / 0.74;
+  --glass-subtle-fill-from: 26 28 34 / 0.7;
+  --glass-subtle-fill-to: 20 22 27 / 0.62;
+  --glass-strong-fill-from: 29 31 37 / 0.88;
+  --glass-strong-fill-to: 23 25 30 / 0.8;
+  --glass-fallback-fill: 24 26 31 / 0.98;
+
+  --glass-border: 255 255 255 / 0.09;
+  --glass-rim-top: 255 255 255 / 0.14;
+  --glass-rim-mid: 255 255 255 / 0.06;
+  --glass-rim-accent: 255 255 255 / 0.06;
+  --glass-rim-bottom: 255 255 255 / 0.05;
+  --glass-rim-hover-top: 255 255 255 / 0.2;
+  --glass-rim-hover-bottom: 255 255 255 / 0.11;
+
+  --glass-inner-top: 255 255 255 / 0.07;
+  --glass-inner-left: 255 255 255 / 0.04;
+  --glass-inner-bottom: 0 0 0 / 0.2;
+  --glass-sheen: 255 255 255 / 0.05;
+  --glass-caustic: 255 255 255 / 0.01;
+
+  --input-bg: 28 30 36 / 0.9;
+  --input-bg-hover: 34 37 44 / 0.95;
+  --input-bg-focus: 36 39 46 / 1;
+  --input-border: 255 255 255 / 0.11;
+
+  --glass-shadow: 0 2px 8px rgb(0 0 0 / 0.24), 0 12px 28px -14px rgb(0 0 0 / 0.42);
+  --glass-shadow-subtle: 0 1px 4px rgb(0 0 0 / 0.2), 0 8px 18px -10px rgb(0 0 0 / 0.34);
+  --glass-shadow-hover: 0 6px 16px rgb(0 0 0 / 0.34), 0 16px 32px -14px rgb(0 0 0 / 0.5);
+
+  --orb-1: 58 64 76 / 0.1;
+  --orb-2: 46 50 60 / 0.08;
+  --orb-3: 52 58 68 / 0.08;
+  --orb-4: 44 48 58 / 0.06;
+
+  --gradient-canvas: none;
+  --scrim: 0 0 0 / 0.64;
+  --pill-indicator: 91 155 213 / 0.14;
+  --code-bar-bg: 18 20 24 / 0.96;
+}
+
+/* ---- Background-Only Glass Backdrop Mode (data-backdrop='silk') ---- */
+/* Only adjusts the background & makes glass slightly clearer so the silk editorial wallpaper shines through cleanly */
+[data-backdrop='silk'][data-theme='light'] {
+  --glass-fill-from: 255 255 255 / 0.62;
+  --glass-fill-to: 255 255 255 / 0.46;
+  --glass-strong-fill-from: 255 255 255 / 0.68;
+  --glass-strong-fill-to: 252 253 255 / 0.52;
+  --glass-blur: 3px;
+  --glass-blur-strong: 4px;
+  --glass-saturate: 1.65;
+}
+
+[data-backdrop='silk'][data-theme='dark'] {
+  --glass-fill-from: 22 25 32 / 0.54;
+  --glass-fill-to: 18 20 26 / 0.42;
+  --glass-strong-fill-from: 24 27 34 / 0.62;
+  --glass-strong-fill-to: 18 20 26 / 0.48;
+  --glass-blur: 3px;
+  --glass-blur-strong: 4px;
+  --glass-saturate: 1.55;
+  --glass-border: 255 255 255 / 0.16;
+}
+
+[data-density='compact'] {
+  --space-section: 3.25rem;
+  --space-gutter: 1.25rem;
+  --space-card: 1.1rem;
+}

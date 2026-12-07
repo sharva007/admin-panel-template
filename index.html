@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-backdrop="silk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodnestX — Enterprise Admin Panel</title>
+    <script>
+      ;(function () {
+        function makeStore() {
+          var data = Object.create(null)
+          return {
+            getItem: function (k) { return Object.prototype.hasOwnProperty.call(data, k) ? data[k] : null },
+            setItem: function (k, v) { data[k] = String(v) },
+            removeItem: function (k) { delete data[k] },
+            clear: function () { data = Object.create(null) },
+            key: function (i) { return Object.keys(data)[i] || null },
+            get length() { return Object.keys(data).length },
+          }
+        }
+        ;['localStorage', 'sessionStorage'].forEach(function (name) {
+          try {
+            var s = window[name]
+            s.setItem('__cx_test__', '1')
+            s.removeItem('__cx_test__')
+          } catch (e) {
+            try {
+              Object.defineProperty(window, name, { value: makeStore(), configurable: true })
+            } catch (_1) {
+              try {
+                Object.defineProperty(Window.prototype, name, { value: makeStore(), configurable: true })
+              } catch (_) {}
+            }
+          }
+        })
+      })()
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&family=Fira+Code:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
